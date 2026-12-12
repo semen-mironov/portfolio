@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    font-family: "Roboto";
+}
+
+body {
+    background: #0F0D13;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+nav {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    align-items: center;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    background: #36343B;
+    padding: 10px 30px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.hero {
+    margin-top: 50px;
+    width: 100%;
+}
+
+.hero-img {
+    height: 800px;
+    width: 100%;
+    background: #211F26;
+    border-radius: 20px;
+    border: 1px solid #938F99;
+}
+
+.sec-2 {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sec-2 .left-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.sec-2 .nav-btn {
+    width: 120px;
+}
+
+.nav-btn:hover {
+    background: #CAC4D0;
+    color: #000;
+}
+
+.sec-2 p {
+    font-size: 20px;
+    max-width: 40%;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.card {
+    width: 20%;
+    background: #36343B;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.selected {
+    width: 45%;
+}
+
+@media (max-width: 1300px) {
+    .container {
+        max-width: 1024px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .card {
+        width: 50%;
+    }
+    .sec-2 {
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+    }
+    .container {
+        max-width: 768px;
+    }
+    .hero-img {
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 400px;
+    }
+    .links {
+        display: none;
+    }
+}
+
